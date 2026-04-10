@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/
+
+# Results
+*_results.txt
+*_results.png
+attack_comparison_results.txt
+training_curves.png
+attack_performance.png
+cifar10_attack_results.txt
+
+# IDE
+.idea/
+.vscode/
